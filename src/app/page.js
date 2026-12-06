@@ -33,7 +33,7 @@ export default function Home() {
           width: "320px",
         }}
       >
-        <h1 style={{ marginBottom: "24px", fontSize: "32px", fontWeight: "bold" }}>Home</h1>
+        <h1 style={{ marginBottom: "24px", fontSize: "32px", fontWeight: "bold" }}>Home - Updated</h1>
         <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
           <Link href="/profile" style={buttonStyle}>Profile</Link>
           <Link href="/contact" style={buttonStyle}>Contact</Link>
